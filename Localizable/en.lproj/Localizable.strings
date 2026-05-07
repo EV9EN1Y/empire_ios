@@ -1,0 +1,273 @@
+/* 
+  Localizable.strings
+  Empire
+
+  Created by Евгений Черников on 18.02.2025.
+  
+*/
+"экран загрузки1" = "английский";
+"CFBundleDisplayName" = "Empire";
+"назад" = "back";
+/*  ЭКРАН ЗАГРУЗКИ - СТАРТОВЫЙ */
+"Загрузка" = "Loading";
+"Загрузка."  = "Loading.";
+"Загрузка.."  = "Loading..";
+"Загрузка..."  = "Loading...";
+"Успешно!"  = "Loading finished!";
+
+/* ЭКРАН КАЛЕНДАРЬ = ПЕРВЫЙ РАБОЧИЙ ЭКРАН */
+"К А Л Е Н Д А Р Ь" = "C A L E N D A R";
+
+/* ФАЙЛ notifications */
+"ЖКХ" = "H&U";
+"Аренда" = "Rent";
+"не оплачено" = "not paid";
+" дней" = " days";
+" часов" = " hours";
+"Дата оплаты " = "Payment Date ";
+"Сумма: " = "Summ: ";
+" р." = " $.";
+"Завтра: АРЕНДА" = "Tomorrow: RENTAL";
+" руб." = " $";
+"Сегодня: АРЕНДА" = "Today: RENTAL";
+"Сегодня: ЖКХ" = "Today: Utilities";
+"Неоплаченные события" = "Unpaid Events";
+"У вас есть просроченные платежи!" = "You have overdue payments!";
+
+/* ФАЙЛ CalendarCellVC */
+"ПН" = "MON";
+"ВТ" = "TUE";
+"СР" = "WED";
+"ЧТ" = "THU";
+"ПТ" = "FRI";
+"СБ" = "SAT";
+"ВС" = "SUN";
+
+"ФЕВРАЛЬ" = "FEBRUARY";
+"Заметка на текущий месяц" = "Note for the current month";
+
+"Обновление доступно" = "Update is available";
+"Пожалуйста, обновите приложение в App Store." = "Please update the app in the App Store.";
+"Перейти в App Store" = "Go to the App Store";
+"Отмена" = "Cancel";
+
+"назад" = "back";
+"Текущий тариф:" = "Current tariff:";
+"Б А З О В Ы Й" = "B A S I C";
+"Возможность добавить только один объект и одного арендатора." = "The ability to add only one object and one tenant.";
+"Выбрать тариф:" = "Choose a tariff:";
+"Неограниченное число объектов и арендаторов" = "Unlimited number of objects and tenants";
+"руб" = "$";
+"1 год" = "1 year";
+"1 месяц" = "1 month";
+
+
+"Выбрать тариф:" = "Choose a tariff:";
+"   Восстановить покупки!   " = " Restore purchases!   ";
+"Неограниченное число объектов и арендаторов" = "Unlimited number of facilities and tenants";
+"1 год" = "1 year";
+"PRO" = "PRO";
+"1 месяц" = "1 month";
+"БАЗОВЫЙ" = "BASIC";
+"Возможность создать только один объект\nВозможность создать создать только одного арендатора" = "Ability to create only one object\nAbility to create create only one tenant";
+"Возможность создать неограниченное число объектов\nВозможность создать неограниченное число арендаторов" = "The ability to create an unlimited number of (flat)\the ability to create an unlimited number of tenants";
+
+
+
+
+/* ФАЙЛ NoteTableVC */
+
+"З А М Е Т К И" = "N O T E S";
+"Добавить заметку" = "Add note";
+"Удалить" = "Delete";
+ 
+/* ФАЙЛ NoteCell */
+"Текст" = "Text";
+"скопировано" = "copied";
+
+/* ФАЙЛ AllObjectViewController */
+"В С Е  О Б Ъ Е К Т Ы" = "A L L  O B J E C T S";
+"Добавить объект" = "Add an object";
+" Адресс: " = " Address";
+" Заметка:\n " = "Notes:\n ";
+"Удалить" = "Delete";
+
+/* ФАЙЛ AllOblectCellVC */
+" Объект № " = " Object № ";
+
+/* ФАЙЛ NewObjectVC */
+"Н О В Ы Й  О Б Ъ Е К Т" = "OBJECT";
+"Сохранить" = "Save";
+"Название:" = "Name:";
+"Адрес:" = "Address:";
+"Адресс:" = "Address:";
+"Этаж:" = "Floor:";
+"№ кв:" = "Entrance:";
+"Заметка:" = "Note";
+"Фото:" = "Photo";
+"Добавить фото" = "Add photo";
+"Доступ к фото запрещен" = "Access to photos is prohibited";
+"Пожалуйста, разрешите доступ к фото в настройках приложения." = "Please allow access to photos in the application settings.";
+"Настройки" = "Settings";
+"Отмена" = "Cancel";
+
+/* ФАЙЛ ActionViewController */
+"Б Л И Ж А Й Ш И Е  С О Б Ы Т И Я" = "U P C O M I N G  E V E N T S";
+"заметка" = "Note";
+" р." = " $.";
+" Оплата Аренды " = " Rent Payment ";
+" Через " = " Due in ";
+" дней " = " days ";
+" и " = " and ";
+" ч." = " h.";
+" Оплата ЖКХ       " = "Utility Payment   ";
+
+
+
+"  Через " = "  Through ";
+"  через" = "  Through";
+" дн. " = " day. ";
+" дн." = " day.";
+"  Просрочено" = "  Overdue";
+"" = "";
+"  Завтра" = "  Tomorrow";
+"  Сегодня" = "  Today";
+
+
+"г." = "y.";
+
+/* ФАЙЛ ActionCellVC */
+"Аренда:" = "Rent:";
+"р" = "$";
+"ЖКХ:" = "H&U:";
+" Заметка " = "Note ";
+
+/* ФАЙЛ СontrolPayment */
+"К О Н Т Р О Л Ь   О П Л А Т Ы" = "CONTROL PAYMENTS";
+"Объект №" = "Object №";
+"Адресс:" = "Address:";
+"Договор    с                           по:" = "Contract from                          to:";
+"Арендатор:" = "Tenant:";
+"тел.1:" = "phone 1:";
+"тел.2:" = "phone 2:";
+"Животные:" = "Animals:";
+"нет имени" = "no name";
+"есть животные" = "has animals";
+"нет животных" = "no animals";
+"Заметка" = "Note";
+
+
+/* ФАЙЛ UpInterfaceControlVC */
+"Дата аренды:" = "Rental Date:";
+"Сумма аренды:" = "Rental Amount: ";
+"Дата ЖКХ:" = "Utilities Date:";
+"Сумма ЖКХ:" = "Utilities Amount:";
+"Показания счетчиков"  = "Meter Readings";
+"Холод.1                              объем"   = "Cold.1                                  volume";
+"Горяч.1                               объем"  = "Hot.1                                   volume";
+"Холод.2                             объем"    = "Cold.2                                 volume";
+"Горяч.2                              объем"   = "Hot.2                                   volume";
+"Статус счетчиков:" = "Meter Status:";
+"не оплачено" = "not paid";
+"не получены" = "not received";
+"оплачено" = "paid";
+"получены" = "received";
+
+
+
+/* ФАЙЛ AllTenantViewController */
+"В С Е  А Р Е Н Д А Т О Р Ы" = "A L L  T E N A N T";
+"Заселить арендатора" = "Add Tenant";
+" ₽" = " $";
+" по " = " to ";
+" c " = " from ";
+"Удалить" = "Delete";
+
+"Подтверждение" = "Confirmation";
+"Вы уверены, что хотите удалить этого арендатора?\n Будет удалена помесячная информация о платежах, датах и показаниях счетчиков данного договора" = "Are you sure you want to delete this tenant?\n Monthly information about payments, dates, and meter readings of this agreement will be deleted";
+"Отменить" = "Cancel";
+
+/* ФАЙЛ NewTenantCellVC */
+" Аренда:" = " Rent:";
+" Сумма аренды" = "Rental Amount";
+" Договор:" = "Contract";
+" Ф И О:" = "full name";
+"Выберете объект" = "Choose an oblect";
+"Фамилия" = "Surname";
+"Имя" = "Name";
+"Отчество" = "Middle name";
+"Тел." = "Phone Number";
+
+/* ФАЙЛ NewTenantVC */
+"Н О В Ы Й  А Р Е Н Д А Т О Р" = "T E N A N T";
+"Сохранить" = "Save";
+"Объект:" = "Object:";
+"Фамилия:" = "Last name:";
+"Имя:" = "First name:";
+"Отчество:" = "Patronymic:";
+"Телефон:" = "Phone numb";
+"Залог:" = "Depozit";
+"Живнотные:" = "Animals";
+"№ договора:" = "Contract №";
+"Договор с:" = "Contract frm";
+"                  по:" = "                    to:";
+"Аренда:" = "Rent:";
+"Оплатa:" = "Payment:";
+"Заметка:" = "Note:";
+"Тел." = "phone number";
+"есть животные" = "has animals";
+"нет животных" = "no animals";
+"д.м.г" = "d.m.y (date)";
+"Внимание, внимательно ставьте дату договора" = "Attention, please carefully enter the contract date";
+"Пересоздать дату договора после сохранения невозможно" = "It is not possible to recreate the contract date after saving";
+
+"Внимание, некорректная дата договора" = "Attention, the contract date is incorrect";
+
+"Создайте нового арендатора и укажите дату в правильном формате" = "Create a new tenant and specify the date in the correct format";
+
+
+
+"Сохранить" = "Save";
+
+/* ФАЙЛ ModelData */
+"Адресс: " = "Address:";
+"Этаж: " = "Floor:";
+", № кв: " = ", № flat: ";
+
+"Январь 01" = "January 01";
+"Февраль 02" = "February 02";
+"Март 03" = "March 03";
+"Апрель 04" = "April 04";
+"Май 05" = "May 05";
+"Июнь 06" = "June 06";
+"Июль 07" = "July 07";
+"Август 08" = "August 08";
+"Сентябрь 09" = "September 09";
+"Октябрь 10" = "October 10";
+"Ноябрь 11" = "November 11";
+"Декабрь 12" = "December 12";
+"Укажите дату в формате: д.м.г \n при первом заселении арендатора" = "Please enter the date in the format: d.m.y \n at the time of the tenant's first check-in.";
+"A" = "R";
+"A" = "R";
+
+
+"Воскресенье" = "Sunday";
+"Понедельник" = "Monday" ;
+"Вторник" = "Tuesday";
+"Среда" = "Wednesday";
+"Четверг" = "Thursday";
+"Пятница" = "Friday";
+"Суббота" = "Saturday";
+
+"A" = "R";
+"жкх" = "H&U";
+
+
+/* файл BaseViewController */
+
+"календарь" = "calendar";
+"объекты" = "objects";
+"арендаторы" = "tenants";
+"события" = "action";
+
+

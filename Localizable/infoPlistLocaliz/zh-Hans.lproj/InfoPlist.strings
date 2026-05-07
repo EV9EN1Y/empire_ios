@@ -1,0 +1,14 @@
+/* 
+  InfoPlist.strings
+  Empire
+
+  Created by Евгений Черников on 21.02.2025.
+  
+*/
+CFBundleNam = "帝国";
+
+CFBundleDisplayName = "帝国";
+
+NSUserNotificationsUsageDescription = "允许访问通知，以便我们可以通知您有关租金和水电费的付款日期。";
+
+NSPhotoLibraryUsageDescription = "我们请求访问您的照片库，以便在此应用程序中下载和保存您的对象的图像。 这将帮助您避免在大量创建的对象中感到困惑。";

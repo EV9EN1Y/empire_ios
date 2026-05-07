@@ -1,0 +1,217 @@
+{
+  "appPolicies" : {
+    "eula" : "",
+    "policies" : [
+      {
+        "locale" : "en_US",
+        "policyText" : "",
+        "policyURL" : ""
+      }
+    ]
+  },
+  "identifier" : "1AFEE296",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+
+  ],
+  "settings" : {
+    "_applicationInternalID" : "6742255657",
+    "_compatibilityTimeRate" : {
+      "3" : 6
+    },
+    "_developerTeamID" : "MF5MXG95XN",
+    "_failTransactionsEnabled" : false,
+    "_lastSynchronizedDate" : 762685587.86038303,
+    "_locale" : "en_US",
+    "_storefront" : "USA",
+    "_storeKitErrors" : [
+      {
+        "current" : {
+          "index" : 2,
+          "type" : "generic"
+        },
+        "enabled" : false,
+        "name" : "Load Products"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Purchase"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Verification"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "App Store Sync"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Subscription Status"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "App Transaction"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Manage Subscriptions Sheet"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Refund Request Sheet"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Offer Code Redeem Sheet"
+      }
+    ],
+    "_timeRate" : 1002
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "21643472",
+      "localizations" : [
+
+      ],
+      "name" : "Group_pay_01",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "39.99",
+          "familyShareable" : false,
+          "groupNumber" : 2,
+          "internalID" : "6742701339",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Access to all app features for 1 year",
+              "displayName" : "one-year subscription",
+              "locale" : "en_AU"
+            },
+            {
+              "description" : "Access to all app features for 1 year",
+              "displayName" : "one-year subscription",
+              "locale" : "en_CA"
+            },
+            {
+              "description" : "Access to all app features for 1 year",
+              "displayName" : "one-year subscription",
+              "locale" : "en_US"
+            },
+            {
+              "description" : "使用所有应用程序功能1年",
+              "displayName" : "订阅一年",
+              "locale" : "zh_CN"
+            },
+            {
+              "description" : "使用所有应用程序功能1年",
+              "displayName" : "订阅一年",
+              "locale" : "zh_CN"
+            },
+            {
+              "description" : "Access to all app features for 1 year",
+              "displayName" : "one-year subscription",
+              "locale" : "en_GB"
+            },
+            {
+              "description" : "Доступ ко всем функциям приложения на 1 год",
+              "displayName" : "Подписка на 1 год",
+              "locale" : "ru"
+            }
+          ],
+          "productID" : "year_subscribe_01",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "Годовая подписка 1",
+          "subscriptionGroupID" : "21643472",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
+        },
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "4.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "6742700566",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "access to all app functions for 1 month",
+              "displayName" : "one-month",
+              "locale" : "en_GB"
+            },
+            {
+              "description" : "使用所有应用程序功能1个月",
+              "displayName" : "1个月订阅",
+              "locale" : "zh_CN"
+            },
+            {
+              "description" : "access to all app functions for 1 month",
+              "displayName" : "one-month",
+              "locale" : "en_CA"
+            },
+            {
+              "description" : "使用所有应用程序功能1个月",
+              "displayName" : "1个月订阅",
+              "locale" : "zh_CN"
+            },
+            {
+              "description" : "access to all app functions for 1 month",
+              "displayName" : "one-month",
+              "locale" : "en_AU"
+            },
+            {
+              "description" : "access to all app functions for 1 month",
+              "displayName" : "one-month",
+              "locale" : "ar"
+            },
+            {
+              "description" : "access to all app functions for 1 month",
+              "displayName" : "one-month ",
+              "locale" : "en_US"
+            },
+            {
+              "description" : "Доступ ко всем функциям на один месяц",
+              "displayName" : "Подписка на 1 месяц ",
+              "locale" : "ru"
+            }
+          ],
+          "productID" : "monthSubscribe01",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "Месячная подписка 1",
+          "subscriptionGroupID" : "21643472",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 4,
+    "minor" : 0
+  }
+}

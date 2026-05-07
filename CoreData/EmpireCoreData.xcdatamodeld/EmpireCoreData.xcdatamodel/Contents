@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<model type="com.apple.IDECoreDataModeler.DataModel" documentVersion="1.0" lastSavedToolsVersion="23605" systemVersion="24D60" minimumToolsVersion="Automatic" sourceLanguage="Swift" userDefinedModelVersionIdentifier="">
+    <entity name="DataObjects" representedClassName="DataObjects" syncable="YES">
+        <attribute name="adressObject" optional="YES" attributeType="String"/>
+        <attribute name="flatNumbObject" optional="YES" attributeType="String"/>
+        <attribute name="floorObject" optional="YES" attributeType="String"/>
+        <attribute name="noteObject" optional="YES" attributeType="String"/>
+        <attribute name="numberObject" optional="YES" attributeType="String"/>
+        <attribute name="photoObject" optional="YES" attributeType="Transformable" customClassName="[Data]"/>
+    </entity>
+    <entity name="DataTenants" representedClassName="DataTenants" syncable="YES">
+        <attribute name="animalTen" optional="YES" attributeType="String"/>
+        <attribute name="contractNuber" optional="YES" attributeType="String"/>
+        <attribute name="controlInfoArray" optional="YES" attributeType="Transformable" customClassName="[[String]]"/>
+        <attribute name="date1Contract" optional="YES" attributeType="String"/>
+        <attribute name="date2Contract" optional="YES" attributeType="String"/>
+        <attribute name="depositTen" optional="YES" attributeType="String"/>
+        <attribute name="nameTen" optional="YES" attributeType="String"/>
+        <attribute name="noteControl" optional="YES" attributeType="String"/>
+        <attribute name="noteTenant" optional="YES" attributeType="String"/>
+        <attribute name="numbObjectTen" optional="YES" attributeType="String"/>
+        <attribute name="patronymicTen" optional="YES" attributeType="String"/>
+        <attribute name="paymentDateRent" optional="YES" attributeType="String"/>
+        <attribute name="rentSumm" optional="YES" attributeType="String"/>
+        <attribute name="surnameTen" optional="YES" attributeType="String"/>
+        <attribute name="telephone1Ten" optional="YES" attributeType="String"/>
+        <attribute name="telNameNumber2" optional="YES" attributeType="String"/>
+        <attribute name="telNumb2" optional="YES" attributeType="String"/>
+    </entity>
+</model>
